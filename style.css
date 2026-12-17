@@ -496,7 +496,13 @@ a {
   height: 150px;
   object-fit: contain;
 }
+.branding-bottom img {
+  transition: transform 0.25s ease;
+}
 
+.branding-bottom img:hover {
+  transform: scale(1.04);
+}
 /* CONTACT */
 
 .final-stop {
