@@ -389,10 +389,9 @@ a {
 
 .paintings-grid {
   grid-template-columns: 1fr 1.3fr;
-  gap: 20px;
-  align-items: center;
+  gap: 0;
+  align-items: stretch;
 }
-
 .paintings-grid img {
   width: 100%;
   display: block;
